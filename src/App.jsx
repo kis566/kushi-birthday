@@ -7,7 +7,6 @@ import Layout from './layout/Layout'
 import Home from './pages/Home'
 import LoveLetter from './pages/LoveLetter'
 import Scrapbook from './pages/Scrapbook'
-import Test from './pages/Test'
 import OpeningAnimation from './components/OpeningAnimation'
 
 // Fixed presentation timings — not personal data, so they stay out of siteData.js.
@@ -22,7 +21,6 @@ const router = createHashRouter(createRoutesFromElements(
     <Route index element={<Home />} />
     <Route path='love-letter' element={<LoveLetter />} />
     <Route path='scrapbook' element={<Scrapbook />} />
-    <Route path='test' element={<Test />} />
   </Route>
 ))
 

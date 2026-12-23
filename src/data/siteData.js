@@ -9,7 +9,7 @@
  *
  *  Quick checklist when reusing this for someone else:
  *   1. Update `person` and `sender`.
- *   2. Replace the photo in `src/assets/orihime.jpg` (or change `person.photo`).
+ *   2. Replace the photo in `src/assets/kushi.jpg` (or change `person.photo`).
  *   3. Rewrite `littleLetter`, `bigLetter` and `loveNotes`.
  *   4. Edit `memories`, `timeline`, `reasons` and `wishes`.
  *   5. Optionally change `scrapbook.title` and `scrapbook.intro`.

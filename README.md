@@ -177,13 +177,9 @@ The little decorations used throughout the scrapbook live in `public/stickers/`.
 <p align="center"><strong>Paper textures</strong></p>
 
 <p align="center">
-  <img src="public/stickers/flower-sheet-alpha.webp" alt="Flower paper sheet" width="112" />
-  &nbsp;&nbsp;
   <img src="public/stickers/love-paper-sheet.webp" alt="Love-themed paper sheet" width="112" />
   &nbsp;&nbsp;
   <img src="public/stickers/paper-light.webp" alt="Light paper texture" width="112" />
-  &nbsp;&nbsp;
-  <img src="public/stickers/red-paper-sheet.webp" alt="Red paper sheet" width="112" />
 </p>
 
 <p align="center"><strong>Decorative tape</strong></p>
