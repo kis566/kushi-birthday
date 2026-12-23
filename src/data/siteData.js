@@ -38,8 +38,8 @@ export const person = {
 };
 
 export const sender = {
-  name: 'Aapka Apna',
-  signature: 'Hamesha aapke saath',
+  name: 'Aapka Bhai',
+  signature: 'Aapka Bhai, Teacher Kishan',
 };
 
 /* ---------------------------------------------------------------------------
@@ -47,7 +47,7 @@ export const sender = {
  * ------------------------------------------------------------------------ */
 
 export const littleLetter = {
-  from: 'Aapka Apna',
+  from: 'Aapka Bhai, Teacher Kishan',
   date: '23 · 12 · 2026',
   greeting: `Pyaari ${person.name},`,
   paragraphs: [
@@ -56,7 +56,7 @@ export const littleLetter = {
     'Naya saal aapke liye naye dreams, beautiful moments aur bahut saari achievements lekar aaye.',
   ],
   closing: 'Bahut saara pyaar,',
-  signature: 'Aapka Apna',
+  signature: 'Aapka Bhai, Teacher Kishan',
   stamp,
 };
 
